@@ -1,0 +1,106 @@
+Índices revisados
+
+1. Algoritmos de ordenação
+
+- Introdução: problema, aplicações e tipos de ordenação.
+- Fundamentos: estabilidade, ordenação in-place e por comparação.
+- Algoritmos elementares: Bubble, Selection e Insertion Sort.
+- Algoritmos avançados: Merge, Quick e Heap Sort.
+- Ordenação não comparativa: Counting, Radix e Bucket Sort.
+- Análise: complexidade temporal e espacial; melhor, médio e pior caso.
+- Comparação prática: implementação, testes e critérios de escolha.
+
+2. Estruturas de dados lineares
+
+- Fundamentos: estruturas lineares, TAD e representação.
+- Listas: estáticas, encadeadas, duplamente encadeadas e circulares; busca, inserção e remoção.
+- Pilhas: conceito LIFO, operações e implementações.
+- Filas: conceito FIFO, filas circulares, operações e implementações.
+- Deques: operações nas duas extremidades e implementações.
+- Análise e aplicações: complexidade, uso de memória e escolha da estrutura.
+
+3. Programação orientada a objetos
+
+- Fundamentos: paradigmas e conceitos de orientação a objetos.
+- Classes e objetos: atributos, métodos, construtores e ciclo de vida.
+- Encapsulamento e abstração: modificadores de acesso e interfaces.
+- Sobrecarga: métodos, construtores e operadores.
+- Herança: classes base e derivadas, hierarquias e sobrescrita.
+- Polimorfismo: estático e dinâmico, vinculação e classes abstratas.
+- Relacionamentos e projeto: associação, agregação, composição e modelagem.
+
+4. Gerenciamento de memória
+
+- Fundamentos: memória física, virtual e organização de processos.
+- Espaço de memória: código, dados, heap e stack.
+- Alocação: estática e dinâmica; ponteiros e referências.
+- Gerenciamento manual: liberação, vazamentos e ponteiros inválidos.
+- Gerenciamento automático: contagem de referências e coleta de lixo.
+- Fragmentação: interna, externa e compactação.
+- Memória virtual: paginação, tabelas de páginas, page faults e swapping.
+- Alocação e desempenho: First Fit, Best Fit, FIFO e LRU; localidade e segurança.
+
+5. Metodologias de desenvolvimento de algoritmos
+
+- Estratégias algorítmicas: características dos problemas e escolha da abordagem.
+- Divisão e conquista: dividir, resolver e combinar; recorrências; Merge Sort e busca binária.
+- Programação dinâmica: subproblemas sobrepostos, subestrutura ótima, memoização e tabulação; mochila e LCS.
+- Algoritmos gulosos: escolha local, optimalidade e prova de correção; seleção de atividades e troco.
+- Comparação: aplicabilidade, optimalidade e complexidade temporal e espacial.
+- Implementação e experimentação: comparação de soluções e desempenho.
+
+6. Estruturas de dados não lineares: árvores e grafos
+
+- Fundamentos: estruturas não lineares e representação.
+- Árvores: terminologia, propriedades, altura, profundidade e percursos.
+- Árvores binárias e de busca: representação, busca, inserção e remoção.
+- Árvores balanceadas: AVL, Red-Black e rotações.
+- Outras árvores: heaps, árvores B/B+ e tries.
+- Grafos: vértices, arestas, tipos, caminhos, ciclos e conectividade.
+- Representação: matrizes e listas de adjacência.
+- Percursos e algoritmos: BFS, DFS, Dijkstra, Bellman-Ford, Prim e Kruskal.
+- Aplicações: redes, rotas, sistemas de arquivos e dependências.
+
+
+7. Sistemas criptográficos
+
+- Fundamentos: objetivos, conceitos e história da criptografia.
+- Matemática aplicada: aritmética modular, primos e inverso modular.
+- Criptografia simétrica: cifras de bloco e fluxo; AES e modos de operação.
+- Criptografia assimétrica: chaves públicas e privadas; RSA e Diffie-Hellman.
+- Funções hash: propriedades, SHA-2 e SHA-3; integridade.
+- Assinaturas e certificados: verificação, PKI e cadeia de confiança.
+- Protocolos e segurança: TLS, SSH, ataques, gestão de chaves e criptografia pós-quântica.
+
+8. Estrutura de dicionário: árvores, tries e hash
+
+- Fundamentos: pares chave-valor; busca, inserção e remoção.
+- Dicionários com árvores: árvores de busca e balanceadas.
+- Tries: prefixos, operações, complexidade e aplicações.
+- Tabelas hash: funções hash, índices e colisões.
+- Tratamento de colisões: encadeamento, endereçamento aberto e sondagens.
+- Desempenho: fator de carga, redimensionamento, rehashing e complexidade.
+- Comparação e aplicações: árvores, tries e hash; mapas, índices e cache.
+
+9. Técnicas de análise de algoritmos
+
+- Fundamentos: eficiência, tamanho da entrada e recursos computacionais.
+- Complexidade temporal: contagem de operações; melhor, médio e pior caso.
+- Notações assintóticas: O, Ω, Θ, o e ω.
+- Complexidade espacial: memória auxiliar, recursão e pilha de execução.
+- Recorrências: expansão, árvore de recursão e Teorema Mestre.
+- Análise amortizada: métodos agregado, contábil e potencial.
+- Análise experimental: medição de tempo e memória, testes e comparação.
+- Escalabilidade e trade-offs: interpretação e escolha de algoritmos.
+
+10. Classes de complexidade de algoritmos
+
+- Fundamentos: problemas computacionais, decisão, busca e otimização; máquina de Turing.
+- Classes básicas: P, NP e EXP; tempo polinomial e exponencial.
+- Classe NP: não determinismo, certificados e verificação polinomial.
+- Relação P versus NP: problema em aberto e implicações.
+- Reduções: transformações em tempo polinomial e comparação de dificuldades.
+- NP-completude: definição e exemplos, como SAT e cobertura de vértices.
+- NP-dificuldade: problemas NP-hard e otimização.
+- Outras classes: co-NP, PSPACE e EXPTIME.
+- Consequências práticas: intratabilidade, aproximação e heurísticas.
