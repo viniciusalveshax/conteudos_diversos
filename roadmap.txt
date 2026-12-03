@@ -1,106 +1,105 @@
-Índices revisados
+Revised Outlines
 
-1. Algoritmos de ordenação
+1. Sorting Algorithms
 
-- Introdução: problema, aplicações e tipos de ordenação.
-- Fundamentos: estabilidade, ordenação in-place e por comparação.
-- Algoritmos elementares: Bubble, Selection e Insertion Sort.
-- Algoritmos avançados: Merge, Quick e Heap Sort.
-- Ordenação não comparativa: Counting, Radix e Bucket Sort.
-- Análise: complexidade temporal e espacial; melhor, médio e pior caso.
-- Comparação prática: implementação, testes e critérios de escolha.
+- Introduction: sorting problem, applications, and types of sorting.
+- Fundamentals: stability, in-place sorting, and comparison-based sorting.
+- Elementary algorithms: Bubble Sort, Selection Sort, and Insertion Sort.
+- Advanced algorithms: Merge Sort, Quick Sort, and Heap Sort.
+- Non-comparison sorting: Counting Sort, Radix Sort, and Bucket Sort.
+- Analysis: time and space complexity; best, average, and worst cases.
+- Practical comparison: implementation, testing, and selection criteria.
 
-2. Estruturas de dados lineares
+2. Linear Data Structures
 
-- Fundamentos: estruturas lineares, TAD e representação.
-- Listas: estáticas, encadeadas, duplamente encadeadas e circulares; busca, inserção e remoção.
-- Pilhas: conceito LIFO, operações e implementações.
-- Filas: conceito FIFO, filas circulares, operações e implementações.
-- Deques: operações nas duas extremidades e implementações.
-- Análise e aplicações: complexidade, uso de memória e escolha da estrutura.
+- Fundamentals: linear data structures, Abstract Data Types (ADTs), and representation.
+- Lists: static, linked, doubly linked, and circular lists; searching, insertion, and deletion.
+- Stacks: LIFO concept, operations, and implementations.
+- Queues: FIFO concept, circular queues, operations, and implementations.
+- Deques: operations at both ends and implementations.
+- Analysis and applications: complexity, memory usage, and data structure selection.
 
-3. Programação orientada a objetos
+3. Object-Oriented Programming
 
-- Fundamentos: paradigmas e conceitos de orientação a objetos.
-- Classes e objetos: atributos, métodos, construtores e ciclo de vida.
-- Encapsulamento e abstração: modificadores de acesso e interfaces.
-- Sobrecarga: métodos, construtores e operadores.
-- Herança: classes base e derivadas, hierarquias e sobrescrita.
-- Polimorfismo: estático e dinâmico, vinculação e classes abstratas.
-- Relacionamentos e projeto: associação, agregação, composição e modelagem.
+- Fundamentals: programming paradigms and object-oriented concepts.
+- Classes and objects: attributes, methods, constructors, and lifecycle.
+- Encapsulation and abstraction: access modifiers and interfaces.
+- Overloading: methods, constructors, and operators.
+- Inheritance: base and derived classes, hierarchies, and overriding.
+- Polymorphism: static and dynamic polymorphism, binding, and abstract classes.
+- Relationships and design: association, aggregation, composition, and modeling.
 
-4. Gerenciamento de memória
+4. Memory Management
 
-- Fundamentos: memória física, virtual e organização de processos.
-- Espaço de memória: código, dados, heap e stack.
-- Alocação: estática e dinâmica; ponteiros e referências.
-- Gerenciamento manual: liberação, vazamentos e ponteiros inválidos.
-- Gerenciamento automático: contagem de referências e coleta de lixo.
-- Fragmentação: interna, externa e compactação.
-- Memória virtual: paginação, tabelas de páginas, page faults e swapping.
-- Alocação e desempenho: First Fit, Best Fit, FIFO e LRU; localidade e segurança.
+- Fundamentals: physical and virtual memory, and process organization.
+- Memory layout: code, data, heap, and stack.
+- Allocation: static and dynamic allocation; pointers and references.
+- Manual memory management: deallocation, memory leaks, and invalid pointers.
+- Automatic memory management: reference counting and garbage collection.
+- Fragmentation: internal and external fragmentation, and compaction.
+- Virtual memory: paging, page tables, page faults, and swapping.
+- Allocation and performance: First Fit, Best Fit, FIFO, and LRU; locality and security.
 
-5. Metodologias de desenvolvimento de algoritmos
+5. Algorithm Design Methodologies
 
-- Estratégias algorítmicas: características dos problemas e escolha da abordagem.
-- Divisão e conquista: dividir, resolver e combinar; recorrências; Merge Sort e busca binária.
-- Programação dinâmica: subproblemas sobrepostos, subestrutura ótima, memoização e tabulação; mochila e LCS.
-- Algoritmos gulosos: escolha local, optimalidade e prova de correção; seleção de atividades e troco.
-- Comparação: aplicabilidade, optimalidade e complexidade temporal e espacial.
-- Implementação e experimentação: comparação de soluções e desempenho.
+- Algorithmic strategies: problem characteristics and selection of an appropriate approach.
+- Divide and conquer: divide, solve, and combine; recurrences; Merge Sort and binary search.
+- Dynamic programming: overlapping subproblems, optimal substructure, memoization, and tabulation; knapsack and LCS.
+- Greedy algorithms: local choices, optimality, and correctness proofs; activity selection and coin change.
+- Comparison: applicability, optimality, and time and space complexity.
+- Implementation and experimentation: comparison of solutions and performance evaluation.
 
-6. Estruturas de dados não lineares: árvores e grafos
+6. Non-Linear Data Structures: Trees and Graphs
 
-- Fundamentos: estruturas não lineares e representação.
-- Árvores: terminologia, propriedades, altura, profundidade e percursos.
-- Árvores binárias e de busca: representação, busca, inserção e remoção.
-- Árvores balanceadas: AVL, Red-Black e rotações.
-- Outras árvores: heaps, árvores B/B+ e tries.
-- Grafos: vértices, arestas, tipos, caminhos, ciclos e conectividade.
-- Representação: matrizes e listas de adjacência.
-- Percursos e algoritmos: BFS, DFS, Dijkstra, Bellman-Ford, Prim e Kruskal.
-- Aplicações: redes, rotas, sistemas de arquivos e dependências.
+- Fundamentals: non-linear data structures and representation.
+- Trees: terminology, properties, height, depth, and traversals.
+- Binary trees and binary search trees: representation, searching, insertion, and deletion.
+- Balanced trees: AVL, Red-Black trees, and rotations.
+- Other trees: heaps, B-trees/B+ trees, and tries.
+- Graphs: vertices, edges, types, paths, cycles, and connectivity.
+- Representation: adjacency matrices and adjacency lists.
+- Traversals and algorithms: BFS, DFS, Dijkstra, Bellman-Ford, Prim, and Kruskal.
+- Applications: networks, routes, file systems, and dependencies.
 
+7. Cryptographic Systems
 
-7. Sistemas criptográficos
+- Fundamentals: objectives, concepts, and history of cryptography.
+- Applied mathematics: modular arithmetic, prime numbers, and modular inverses.
+- Symmetric cryptography: block and stream ciphers; AES and modes of operation.
+- Asymmetric cryptography: public and private keys; RSA and Diffie-Hellman.
+- Hash functions: properties, SHA-2 and SHA-3; data integrity.
+- Digital signatures and certificates: verification, PKI, and chain of trust.
+- Protocols and security: TLS, SSH, attacks, key management, and post-quantum cryptography.
 
-- Fundamentos: objetivos, conceitos e história da criptografia.
-- Matemática aplicada: aritmética modular, primos e inverso modular.
-- Criptografia simétrica: cifras de bloco e fluxo; AES e modos de operação.
-- Criptografia assimétrica: chaves públicas e privadas; RSA e Diffie-Hellman.
-- Funções hash: propriedades, SHA-2 e SHA-3; integridade.
-- Assinaturas e certificados: verificação, PKI e cadeia de confiança.
-- Protocolos e segurança: TLS, SSH, ataques, gestão de chaves e criptografia pós-quântica.
+8. Dictionary Data Structures: Trees, Tries, and Hashing
 
-8. Estrutura de dicionário: árvores, tries e hash
+- Fundamentals: key-value pairs; searching, insertion, and deletion.
+- Tree-based dictionaries: search trees and balanced trees.
+- Tries: prefixes, operations, complexity, and applications.
+- Hash tables: hash functions, indices, and collisions.
+- Collision resolution: chaining, open addressing, and probing.
+- Performance: load factor, resizing, rehashing, and complexity.
+- Comparison and applications: trees, tries, and hashing; maps, indexes, and caches.
 
-- Fundamentos: pares chave-valor; busca, inserção e remoção.
-- Dicionários com árvores: árvores de busca e balanceadas.
-- Tries: prefixos, operações, complexidade e aplicações.
-- Tabelas hash: funções hash, índices e colisões.
-- Tratamento de colisões: encadeamento, endereçamento aberto e sondagens.
-- Desempenho: fator de carga, redimensionamento, rehashing e complexidade.
-- Comparação e aplicações: árvores, tries e hash; mapas, índices e cache.
+9. Algorithm Analysis Techniques
 
-9. Técnicas de análise de algoritmos
+- Fundamentals: efficiency, input size, and computational resources.
+- Time complexity: operation counting; best, average, and worst cases.
+- Asymptotic notation: O, Ω, Θ, o, and ω.
+- Space complexity: auxiliary memory, recursion, and call stack.
+- Recurrences: expansion, recursion trees, and the Master Theorem.
+- Amortized analysis: aggregate, accounting, and potential methods.
+- Experimental analysis: time and memory measurement, testing, and comparison.
+- Scalability and trade-offs: interpretation and algorithm selection.
 
-- Fundamentos: eficiência, tamanho da entrada e recursos computacionais.
-- Complexidade temporal: contagem de operações; melhor, médio e pior caso.
-- Notações assintóticas: O, Ω, Θ, o e ω.
-- Complexidade espacial: memória auxiliar, recursão e pilha de execução.
-- Recorrências: expansão, árvore de recursão e Teorema Mestre.
-- Análise amortizada: métodos agregado, contábil e potencial.
-- Análise experimental: medição de tempo e memória, testes e comparação.
-- Escalabilidade e trade-offs: interpretação e escolha de algoritmos.
+10. Algorithm Complexity Classes
 
-10. Classes de complexidade de algoritmos
-
-- Fundamentos: problemas computacionais, decisão, busca e otimização; máquina de Turing.
-- Classes básicas: P, NP e EXP; tempo polinomial e exponencial.
-- Classe NP: não determinismo, certificados e verificação polinomial.
-- Relação P versus NP: problema em aberto e implicações.
-- Reduções: transformações em tempo polinomial e comparação de dificuldades.
-- NP-completude: definição e exemplos, como SAT e cobertura de vértices.
-- NP-dificuldade: problemas NP-hard e otimização.
-- Outras classes: co-NP, PSPACE e EXPTIME.
-- Consequências práticas: intratabilidade, aproximação e heurísticas.
+- Fundamentals: computational problems, decision, search, and optimization; Turing machines.
+- Basic classes: P, NP, and EXP; polynomial and exponential time.
+- Class NP: nondeterminism, certificates, and polynomial-time verification.
+- P versus NP: open problem and implications.
+- Reductions: polynomial-time transformations and comparison of problem difficulty.
+- NP-completeness: definition and examples, such as SAT and Vertex Cover.
+- NP-hardness: NP-hard problems and optimization.
+- Other classes: co-NP, PSPACE, and EXPTIME.
+- Practical implications: intractability, approximation, and heuristics.
